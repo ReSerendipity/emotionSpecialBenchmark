@@ -5,11 +5,11 @@
 > 恢复开发时，由仓库所有者解除归档（unarchive），更新本声明，并同步修改治理台账中的 `lifecycle`。
 > 治理口径见 [ReSerendipity/.github 治理规范 §15.7](https://github.com/ReSerendipity/.github/blob/main/governance/REPOSITORY_GUIDELINES.md)。
 
-# emotionSpecialBenchmark — 竞品《今日情绪特调》实测记录
+# Emotion-Special-Benchmark — 竞品《今日情绪特调》实测记录
 
 > 2026-12-19 对 TRAE 社区同类竞品《【用TRAE做兴趣卡】今日情绪特调｜把今天的心情，摇成一杯酒》（作者 didi，V1.0.1，已上线）做的逐帧实测存档。
 > 实测时间：2026-12-19 15:35–15:50（北京时间）。本目录是 2026-12-19 时点的静态记录，不代表竞品当前线上状态。
-> 2026-12-28 由原目录名「实测-今日情绪特调-2026-12-19」改为英语驼峰命名 `emotionSpecialBenchmark` 并纳入 Git 版本管理（私有仓库 `emotionSpecialBenchmark`）。
+> 2026-12-28 由原目录名「实测-今日情绪特调-2026-12-19」改为英语驼峰命名 `emotionSpecialBenchmark` 并纳入 Git 版本管理；2026-12-29 按治理规范改为 Train Case `Emotion-Special-Benchmark`，公开并暂时归档。
 
 ## 内容
 
